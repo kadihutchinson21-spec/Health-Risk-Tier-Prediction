@@ -22,9 +22,9 @@ The primary objective is to develop a machine learning approach for predicting p
 
 ### Key Questions
 
-- Can ANN models improve classification accuracy compared with a Logistic Regression baseline?
-- How does increasing ANN architecture complexity affect predictive performance?
-- Can L2 regularization improve model generalization and reduce overfitting?
+* Can ANN models improve classification accuracy compared with a Logistic Regression baseline?
+* How does increasing ANN architecture complexity affect predictive performance?
+* Can L2 regularization improve model generalization and reduce overfitting?
 
 ---
 
@@ -34,15 +34,15 @@ The dataset contains **600 patient records** classified into **three health risk
 
 ### Features
 
-- Age
-- BMI
-- Blood Pressure
-- Glucose
-- Cholesterol
-- Physical Activity
-- Sleep Duration
-- Stress Level
-- Family History
+* Age
+* BMI
+* Blood Pressure
+* Glucose
+* Cholesterol
+* Physical Activity
+* Sleep Duration
+* Stress Level
+* Family History
 
 ---
 
@@ -83,66 +83,80 @@ L2 regularization was introduced to help control model complexity, reduce overfi
 
 ## Tools & Technologies
 
-- **Python**
-- **TensorFlow / Keras**
-- **Scikit-learn**
-- **Pandas**
-- **NumPy**
-- **Matplotlib**
-- **Jupyter Notebook**
+* **Python**
+* **TensorFlow / Keras**
+* **Scikit-learn**
+* **Pandas**
+* **NumPy**
+* **Matplotlib**
+* **Jupyter Notebook**
 
 ---
 
 ## Results
 
-| Model | Accuracy |
-|---|---:|
-| Logistic Regression | **71.67%** |
-| ANN Configuration 1 | **77.50%** |
-| ANN Configuration 2 | **80.83%** |
+| Model                   |   Accuracy |
+| ----------------------- | ---------: |
+| Logistic Regression     | **71.67%** |
+| ANN Configuration 1     | **77.50%** |
+| ANN Configuration 2     | **80.83%** |
 | ANN + L2 Regularization | **81.67%** |
 
 ### Key Findings
 
-- ANN models outperformed the Logistic Regression baseline.
-- Increasing ANN complexity improved classification accuracy from the first to the second ANN configuration.
-- L2 regularization produced the strongest result among the evaluated models.
-- The final ANN approach achieved an accuracy of **81.67%**.
-- This represents a **10 percentage-point improvement** over the Logistic Regression baseline.
-- Learning-curve analysis was used to assess training and validation performance and investigate potential overfitting.
+* ANN models outperformed the Logistic Regression baseline.
+* Increasing ANN complexity improved classification accuracy from the first to the second ANN configuration.
+* L2 regularization produced the strongest result among the evaluated models.
+* The final ANN approach achieved an accuracy of **81.67%**.
+* This represents a **10 percentage-point improvement** over the Logistic Regression baseline.
+* Learning-curve analysis was used to assess training and validation performance and investigate potential overfitting.
 
 ---
 
 ## Visualizations & Evaluation
 
-The project includes visual analysis and model evaluation using:
+The project includes visual analysis and model evaluation using learning curves, confusion matrices, model accuracy comparison, classification metrics, and training and validation performance.
 
-- Learning curves
-- Confusion matrices
-- Model accuracy comparison
-- Classification metrics
-- Training and validation performance
+### Model Accuracy Comparison
+
+The models were compared based on classification accuracy. The ANN models outperformed the Logistic Regression baseline, with the ANN + L2 Regularization model achieving the highest accuracy of **81.67%**.
+
+![Model Accuracy Comparison](images/model_accuracy_comparison.png)
+
+### Learning Curve
+
+The learning curve for ANN Configuration 2 compares training and validation accuracy across different training set sizes. Training accuracy remained close to 100%, while validation accuracy increased to approximately 80%. The gap between training and validation performance indicates potential overfitting.
+
+![Learning Curve](images/learning_curve.png)
+
+### ANN Configuration 2 Confusion Matrix
+
+The confusion matrix shows the classification performance of ANN Configuration 2 across the three health-risk tiers. It provides a visual comparison between the actual and predicted classes.
+
+![ANN Configuration 2 Confusion Matrix](images/ann_confusion_matrix.png)
 
 ---
 
 ## Repository Contents
 
-- `Patient_Health_Risk_Prediction_Using_ANN.ipynb` — complete analysis and model development notebook
-- `Health_Risk_Tiers_v2.xlsx` — project dataset
-- `requirements.txt` — Python dependencies
+* `Patient_Health_Risk_Prediction_Using_ANN.ipynb` — complete analysis and model development notebook
+* `Health_Risk_Tiers_v2.xlsx` — project dataset
+* `requirements.txt` — Python dependencies
+* `images/` — project visualization images
 
 ---
 
 ## Future Improvements
 
-- Evaluate the approach on a larger and more diverse healthcare dataset.
-- Explore additional neural network architectures and hyperparameter combinations.
-- Investigate class imbalance and evaluate techniques such as SMOTE where appropriate.
-- Add cross-validation and additional performance metrics such as precision, recall, and F1-score by class.
-- Develop an interactive analytics interface for demonstrating model predictions.
+* Evaluate the approach on a larger and more diverse healthcare dataset.
+* Explore additional neural network architectures and hyperparameter combinations.
+* Investigate class imbalance and evaluate techniques such as SMOTE where appropriate.
+* Add cross-validation and additional performance metrics such as precision, recall, and F1-score by class.
+* Develop an interactive analytics interface for demonstrating model predictions.
 
 ---
 
 ## Disclaimer
 
 This project was developed for educational and portfolio purposes. It demonstrates machine learning techniques for health-risk classification and should not be used as a substitute for professional medical assessment, diagnosis, or treatment.
+
